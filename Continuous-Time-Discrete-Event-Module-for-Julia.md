@@ -7,7 +7,7 @@ This module creates stochastic simulations in continuous time suitable for discr
 
 ## How do I create a simulation?
 
-1. Create a physical state for the system.
+1. Create a [physical state](Physical-State-for-a-Continuous-Time-Discrete-Event-Simulation) for the system.
 1. Create transitions which change that state.
    1. Each transition has a hazard rate.
    1. Each transition has a firing operator.
