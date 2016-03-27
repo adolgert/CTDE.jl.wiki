@@ -11,5 +11,5 @@ This module creates stochastic simulations in continuous time suitable for discr
 1. Create [transitions which](Transitions) change that state.
    1. Each transition has a [hazard rate](Hazard-Rate).
    1. Each transition has a [firing operator](Firing-Operator).
-1. Make an observer for the simulation.
-1. Tell it to run.
+1. Make an [observer](Simulation-Observer) for the simulation.
+1. Tell it to [run](Running-a-Simulation).
